@@ -59,8 +59,7 @@
               "title": "語者分離與辨識"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -309,7 +308,7 @@
       "capstone-dashboard:開啟專題看板": false
     }
   },
-  "active": "6c7ee534e2a47589",
+  "active": "62b2b35d1276bc54",
   "lastOpenFiles": [
     "wiki/entities/CLOVA-Note.md",
     "專題/logs/agent-log.md",
