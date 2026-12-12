@@ -1,8 +1,20 @@
 {
   "recentFiles": [
     {
-      "basename": "未命名",
-      "path": "未命名.base"
+      "basename": "競品總表",
+      "path": "競品總表.base"
+    },
+    {
+      "basename": "roadmap",
+      "path": "專題/roadmap.md"
+    },
+    {
+      "basename": "歡迎",
+      "path": "歡迎.md"
+    },
+    {
+      "basename": "104-free-transcription-tools",
+      "path": "wiki/sources/104-free-transcription-tools.md"
     },
     {
       "basename": "語者分離與辨識",
@@ -17,20 +29,12 @@
       "path": "專題/logs/agent-log.md"
     },
     {
-      "basename": "roadmap",
-      "path": "專題/roadmap.md"
-    },
-    {
       "basename": "瓜",
       "path": "daily/瓜.md"
     },
     {
       "basename": "whisper-streaming",
       "path": "wiki/sources/whisper-streaming.md"
-    },
-    {
-      "basename": "歡迎",
-      "path": "歡迎.md"
     },
     {
       "basename": "inbox",

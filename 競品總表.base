@@ -4,3 +4,6 @@ filters:
 views:
   - type: table
     name: 檢視
+    order:
+      - file.name
+      - file.backlinks
