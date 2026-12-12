@@ -49,17 +49,17 @@
             "id": "6c7ee534e2a47589",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "wiki/concepts/語者分離與辨識.md",
-                "mode": "source",
-                "source": false
+                "file": "未命名.base",
+                "viewName": "檢視"
               },
-              "icon": "lucide-file",
-              "title": "語者分離與辨識"
+              "icon": "lucide-table",
+              "title": "未命名"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -137,7 +137,8 @@
               "title": "Notebook Navigator"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -308,8 +309,11 @@
       "capstone-dashboard:開啟專題看板": false
     }
   },
-  "active": "62b2b35d1276bc54",
+  "active": "6c7ee534e2a47589",
   "lastOpenFiles": [
+    "未命名 1.base",
+    "未命名.base",
+    "wiki/concepts/語者分離與辨識.md",
     "wiki/entities/CLOVA-Note.md",
     "專題/logs/agent-log.md",
     "daily/未命名",
@@ -331,8 +335,6 @@
     "未命名 1.canvas",
     "未命名.canvas",
     "log.md",
-    "未命名.base",
-    "未命名 1.base",
     "未命名 2.base",
     "文章追蹤.md",
     "wiki/entities/Voicetag.md",
@@ -341,8 +343,6 @@
     "wiki/concepts/AI會議記錄工作流.md",
     "wiki/sources/persistent-speaker-attribution.md",
     "raw/VoiceStreamAI.md",
-    "raw/09-archive/南大 Whisper-Taiwanese Tv0.5.md",
-    "raw/09-archive/voicetag.md",
     "raw/09-archive",
     "raw/DiariZen Explained.md.tmp.44091.850c7c66f5a8",
     "raw/voicetag.md.tmp.44091.6e02bf57c6e0",

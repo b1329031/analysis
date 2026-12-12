@@ -25,5 +25,14 @@
       ],
       "key": "I"
     }
+  ],
+  "bases:new-file": [
+    {
+      "modifiers": [
+        "Ctrl",
+        "Shift"
+      ],
+      "key": "P"
+    }
   ]
 }

@@ -1,0 +1,6 @@
+filters:
+  and:
+    - file.folder == "wiki/entities"
+views:
+  - type: table
+    name: 檢視
